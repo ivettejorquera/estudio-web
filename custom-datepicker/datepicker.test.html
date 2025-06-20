@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datepicker Unit Tests</title>
+    <link rel="stylesheet" href="datepicker.css">
+    <style>
+        #testResults {
+            margin-top: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            background-color: #f9f9f9;
+        }
+        .test-pass {
+            color: green;
+        }
+        .test-fail {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Datepicker Unit Tests</h1>
+
+    <!-- Include the datepicker component's HTML structure -->
+    <div class="datepicker-container">
+        <div class="datepicker-header">
+            <h2>Select Date Range</h2>
+        </div>
+        <div class="datepicker-options">
+            <button id="today">Today</button>
+            <button id="last7days">Last 7 Days</button>
+            <button id="lastMonth">Last Month</button>
+            <button id="lastYear">Last Year</button>
+            <button id="compare">Compare 2024 vs 2025</button>
+        </div>
+        <div class="datepicker-calendar-area">
+            <!-- Calendar will be rendered here by JavaScript -->
+        </div>
+        <div class="datepicker-selected-range">
+            Selected: <span id="selectedRange"></span>
+        </div>
+    </div>
+
+    <div id="testResults"></div>
+
+    <script src="datepicker.js"></script>
+    <script src="datepicker.test.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Datepicker</title>
+    <link rel="stylesheet" href="datepicker.css">
+</head>
+<body>
+    <div class="datepicker-container">
+        <div class="datepicker-header">
+            <h2>Select Date Range</h2>
+        </div>
+        <div class="datepicker-options">
+            <button id="today">Today</button>
+            <button id="last7days">Last 7 Days</button>
+            <button id="lastMonth">Last Month</button>
+            <button id="lastYear">Last Year</button>
+            <button id="compare">Compare 2024 vs 2025</button>
+        </div>
+        <div class="datepicker-calendar-area">
+            <!-- Calendar will be rendered here by JavaScript -->
+        </div>
+        <div class="datepicker-selected-range">
+            Selected: <span id="selectedRange"></span>
+        </div>
+    </div>
+    <script src="datepicker.js"></script> </body>
+</html>
